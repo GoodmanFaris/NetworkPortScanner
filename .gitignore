@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Reports
+reports/*.txt
+
+# OS files
+.DS_Store
